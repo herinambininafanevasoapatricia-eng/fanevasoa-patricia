@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Fanevasoa Patricia · Portfolio féministe & créative</title>
+    <!-- Google Fonts + Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Formes flottantes animées -->
+    <div class="floating-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+        <div class="shape shape-5"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Fanevasoa Patricia</div>
+            <ul class="nav-menu">
+                <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+                <li><a href="#a-propos" class="nav-link">À propos</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#projets" class="nav-link">Projets</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- SECTION ACCUEIL -->
+        <section id="accueil" class="section hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        Bonjour!<span class="highlight"> moi, Fanevasoa Patricia</span>
+                    </h1>
+                    <p class="hero-subtitle">Créatrice d'impact visuel & design engagé</p>
+                    <p class="hero-description">Je transforme les idées en expériences visuelles puissantes, avec une touche d'audace et beaucoup d'émotion.</p>
+                    <div class="hero-buttons">
+                        <a href="#projets" class="btn btn-primary">Voir mes projets <i class="fas fa-arrow-right"></i></a>
+                        <a href="#contact" class="btn btn-outline">Discutons </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-wrapper">
+                        <img src="2ACL9857~2.PNG" alt="Fanevasoa Patricia" class="profile-img">
+                        <div class="glow-ring"></div>
+                    </div>
+                    
+                    <div class="floating-icon icon-2"><i class="fab fa-figma"></i></div>
+                    <div class="floating-icon icon-3"><i class="fas fa-pen-fancy"></i></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION À PROPOS -->
+        <section id="a-propos" class="section about-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>À propos <span class="accent">de moi</span></h2>
+                    <div class="separator"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p class="about-intro">Je suis <strong>Fanevasoa Patricia</strong>, designer digitale et militante pour une créativité inclusive.</p>
+                        <p>Mon travail célèbre la diversité, l'émancipation féminine et la puissance des couleurs. Je crée des interfaces qui racontent des histoires fortes, avec une identité visuelle unique et percutante.</p>
+                        <p>Diplômée des Beaux-Arts et passionnée par les nouvelles technologies, j'allie l'esthétisme féministe à des solutions interactives modernes.</p>
+                        <div class="skills">
+                            <span>Design UI/UX</span>
+                            <span>Motion design</span>
+                            <span>Direction artistique</span>
+                            <span>Branding inclusif</span>
+                        </div>
+                    </div>
+                    <div class="about-quote">
+                        <i class="fas fa-quote-left"></i>
+                        <p>Créer sans peur, affirmer sa présence, designer un monde plus juste et coloré.</p>
+                        <span>— Patricia</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION SERVICES -->
+        <section id="services" class="section services-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Mes <span class="accent">services</span></h2>
+                    <div class="separator"></div>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                        <h3>Mobile App & Application</h3>
+                        <p>Applications modernes, fluides et centrées sur l'humain.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-trademark"></i></div>
+                        <h3>Branding & Logo</h3>
+                        <p>Identité visuelle forte, logo, charte graphique qui te ressemble.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-pencil-ruler"></i></div>
+                        <h3>Design & Prototyping</h3>
+                        <p>Création de prototypes interactifs et design d'interfaces.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION PROJETS -->
+        <section id="projets" class="section projects-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Mes derniers <span class="accent">projets</span></h2>
+                    <div class="separator"></div>
+                </div>
+                <div class="projects-filter">
+                    <button class="filter-btn active" data-filter="all">Tous</button>
+                    <button class="filter-btn" data-filter="mobile">Mobile App</button>
+                    <button class="filter-btn" data-filter="branding">Branding</button>
+                    <button class="filter-btn" data-filter="design">Design</button>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-item" data-category="mobile">
+                        <div class="project-img">
+                            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=400&h=300&fit=crop" alt="Application mobile">
+                            <div class="overlay"><i class="fas fa-heart"></i></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Heart</h3>
+                            <p>Application de bien-être et connexion féminine</p>
+                        </div>
+                    </div>
+                    <div class="project-item" data-category="mobile">
+                        <div class="project-img">
+                            <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=400&h=300&fit=crop" alt="Application voyage">
+                            <div class="overlay"><i class="fas fa-globe"></i></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Travel</h3>
+                            <p>Application de voyage pour femmes solo</p>
+                        </div>
+                    </div>
+                    <div class="project-item" data-category="branding">
+                        <div class="project-img">
+                            <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?w=400&h=300&fit=crop" alt="Branding">
+                            <div class="overlay"><i class="fas fa-plus"></i></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>RebELLEs</h3>
+                            <p>Identité visuelle pour un collectif féministe</p>
+                        </div>
+                    </div>
+                    <div class="project-item" data-category="design">
+                        <div class="project-img">
+                            <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?w=400&h=300&fit=crop" alt="Prototypage">
+                            <div class="overlay"><i class="fas fa-plus"></i></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Mobile App & Application</h3>
+                            <p>Design & prototypage d'application innovante</p>
+                        </div>
+                    </div>
+                    <div class="project-item" data-category="branding">
+                        <div class="project-img">
+                            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400&h=300&fit=crop" alt="Logo design">
+                            <div class="overlay"><i class="fas fa-plus"></i></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Branding & Logo</h3>
+                            <p>Création d'identité pour marque engagée</p>
+                        </div>
+                    </div>
+                    <div class="project-item" data-category="design">
+                        <div class="project-img">
+                            <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?w=400&h=300&fit=crop" alt="Design prototyping">
+                            <div class="overlay"><i class="fas fa-plus"></i></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Design & Prototyping</h3>
+                            <p>Prototypage d'interface utilisateur</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION CONTACT -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Contactez-<span class="accent">moi</span></h2>
+                    <div class="separator"></div>
+                </div>
+                <div class="contact-wrapper">
+                    <div class="contact-infos">
+                        <div class="contact-card">
+                            <i class="fas fa-envelope"></i>
+                            <h4>Email</h4>
+                            <p>patricia.fanevasoa@crea.fr</p>
+                        </div>
+                        <div class="contact-card">
+                            <i class="fab fa-instagram"></i>
+                            <h4>Instagram</h4>
+                            <p>@fanevasoa.art</p>
+                        </div>
+                        <div class="contact-card">
+                            <i class="fab fa-linkedin-in"></i>
+                            <h4>LinkedIn</h4>
+                            <p>Fanevasoa Patricia</p>
+                        </div>
+                    </div>
+                    <form id="contactForm" class="contact-form">
+                        <input type="text" placeholder="Votre nom" id="name" required>
+                        <input type="email" placeholder="Votre email" id="email" required>
+                        <textarea rows="5" placeholder="Votre message..." id="message" required></textarea>
+                        <button type="submit" class="btn btn-primary">Envoyer <i class="fas fa-paper-plane"></i></button>
+                        <p id="form-message" class="form-feedback"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Fanevasoa Patricia</div>
+            <div class="footer-links">
+                <a href="#accueil">Accueil</a>
+                <a href="#a-propos">À propos</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="social-links">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Gmail"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p class="copyright">© 2025 — Fanevasoa Patricia — Créativité engagée & féministe</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
